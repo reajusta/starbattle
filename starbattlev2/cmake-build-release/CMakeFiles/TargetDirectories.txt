@@ -1,0 +1,3 @@
+/Users/readjusta/Desktop/starbattlev2/cmake-build-release/CMakeFiles/starbattlev2.dir
+/Users/readjusta/Desktop/starbattlev2/cmake-build-release/CMakeFiles/edit_cache.dir
+/Users/readjusta/Desktop/starbattlev2/cmake-build-release/CMakeFiles/rebuild_cache.dir
