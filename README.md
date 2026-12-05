@@ -1,2 +1,45 @@
-# starbattle
-Fast starbattle solver
+# Starbattle 
+## Starbattlev1
+A fast solver that solves the puzzle [Starbattle]([url](https://krazydad.com/play/starbattle/)). 
+
+Implements depth-first search in a Directed Acyclic Graph (DAG). 
+There are certain optimisations: 
+1. Reduces each `Cell` to 2 bytes (with 1 byte `int`) an `State` to 1 byte
+2. Added `centre_of_mass distance to centre` as tiebreaker to ordering regions; regions further from centre first 
+3. Calculates the size of regions at each step to priorise smaller regions
+4. Keeps track of the number of stars in each row and column of the `Grid` to reduce numbers of unnecessary loops in blocking
+
+
+Benchmark tests ran on M5 10 Cores 24GB with `starbattlev1`: 
+
+```
+[================================] 100.00% (100000/100000) 0.2s
+Benchmarked 100 puzzles x 1000 runs (100000 solves) across 10 workers
+Per-solve runtime across all puzzles:
+  min:    0.002 ms
+  avg:    0.014 ms
+  median: 0.011 ms
+  max:    3.039 ms
+Total suite runtime: 0.21 s
+```
+
+## Further Optimisation 
+`starbattlev1` has certain functions that reduces runtime. Notably: 
+1. `neighbours` builds all the possible `Grids` before each `Grid` is checked; if one 'Grid' reaches a solution, the latter are unnecessary
+2. 'starbattlev1' loops through 'CellPairs' and a 'deque', which increases memory allocation
+3. Technically, 1 recursive function is sufficient
+
+`Starbattlev2` tries to optimise these issues. 
+
+Benchmark tests ran on M5 10 Cores 24GB with `starbattlev2`: 
+
+```
+[================================] 100.00% (100000/100000) 0.1s
+Benchmarked 100 puzzles x 1000 runs (100000 solves) across 10 workers
+Per-solve runtime across all puzzles:
+  min:    0.001 ms
+  avg:    0.004 ms
+  median: 0.003 ms
+  max:    2.505 ms
+Total suite runtime: 0.10 s
+```
