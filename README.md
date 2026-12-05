@@ -43,3 +43,16 @@ Per-solve runtime across all puzzles:
   max:    2.505 ms
 Total suite runtime: 0.10 s
 ```
+
+## Installation
+Install the corresponding executable for `v1` or `v2`
+#### For Mac: 
+Make sure a corresponding text file of puzzle string(s) is in the same directory
+
+Within terminal in the directory of the executable, run, in the following format: 
+
+`./<executable_name> <number_of_runs> <text_file_name>` 
+
+For example: 
+
+`./starbattlev1 1000 testpuzzles.txt` 
