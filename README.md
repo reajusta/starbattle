@@ -1,0 +1,2 @@
+# starbattle
+Fast starbattle solver
