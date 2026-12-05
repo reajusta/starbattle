@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/readjusta/Desktop/starbattlev1/cmake-build-release",
+  "command": "/usr/bin/c++ -I/Users/readjusta/Desktop/starbattlev1/. -O3 -DNDEBUG -arch arm64 -fcolor-diagnostics -o CMakeFiles/starbattlev1.dir/starbattle.cpp.o -c /Users/readjusta/Desktop/starbattlev1/starbattle.cpp",
+  "file": "/Users/readjusta/Desktop/starbattlev1/starbattle.cpp",
+  "output": "/Users/readjusta/Desktop/starbattlev1/cmake-build-release/CMakeFiles/starbattlev1.dir/starbattle.cpp.o"
+}
+]
