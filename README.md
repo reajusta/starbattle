@@ -56,3 +56,14 @@ Within terminal in the directory of the executable, run, in the following format
 For example: 
 
 `./starbattlev1 1000 testpuzzles.txt` 
+
+#### For Windows: 
+Make sure a corresponding text file of puzzle string(s) is in the same directory
+
+Within terminal in the directory of the executable, run, in the following format: 
+
+`<executable_name> <number_of_runs> <text_file_name>` 
+
+For example: 
+
+`starbattlev1 1000 testpuzzles.txt` 
