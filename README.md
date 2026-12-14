@@ -46,6 +46,7 @@ Total suite runtime: 0.10 s
 
 ## Installation
 Install the corresponding executable for `v1` or `v2`
+
 #### For Mac: 
 Make sure a corresponding text file of puzzle string(s) is in the same directory
 
@@ -67,3 +68,26 @@ Within terminal in the directory of the executable, run, in the following format
 For example: 
 
 `./starbattlev1 1000 testpuzzles.txt` 
+
+#### Universal (jart/cosmopolitan)
+Utilises [Cosmo]([url](https://github.com/jart/cosmopolitan)) 
+
+'''
+ISC License
+
+Copyright 2026 Justin Alexander Roberts Tunney
+
+Permission to use, copy, modify, and/or distribute this software for
+any purpose with or without fee is hereby granted, provided that the
+above copyright notice and this permission notice appear in all copies.
+'''
+Make sure a corresponding text file of puzzle string(s) is in the same directory
+
+Within terminal in the directory of the executable, run, in the following format: 
+
+`./<executable_name> <number_of_runs> <text_file_name>` 
+
+For example: 
+
+`./starbattlev1 1000 testpuzzles.txt` 
+
