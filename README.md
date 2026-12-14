@@ -70,7 +70,7 @@ For example:
 `./starbattlev1 1000 testpuzzles.txt` 
 
 #### Universal (jart/cosmopolitan)
-Utilises [Cosmo]([url](https://github.com/jart/cosmopolitan)) 
+Utilises [Cosmo](https://github.com/jart/cosmopolitan)
 
 ```
 ISC License
