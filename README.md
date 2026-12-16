@@ -92,3 +92,4 @@ For example:
 
 `./starbattlev1 1000 testpuzzles.txt` 
 
+Note: For Windows, add `.exe` extension. 
